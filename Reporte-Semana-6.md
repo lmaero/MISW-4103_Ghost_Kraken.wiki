@@ -17,6 +17,8 @@ Con base en los criterios de evaluación suministrados, se ejecutaron las siguie
 - La ejecución se realizó en cuatro computadores con las siguientes configuraciones:
 
 #### Configuración de equipos de pruebas
+- Luis Miguel
+
 |Característica|Especificación|
 |:----|:----:|
 |Marca|Lenovo|
