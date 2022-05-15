@@ -23,7 +23,7 @@
 - [Cucumber](https://cucumber.io/)
 - [WebdriverIO](https://webdriver.io/)
 
-## [Reporte Semana 6 - APB Ghost 3.41.1 y 4.44.0](Reporte Semana 6)
+## [Reporte Semana 6 - APB Ghost 3.41.1 y 4.44.0](ReporteSemana6)
 
 ### Mejoras respecto de Semana 5
 De acuerdo a la retroalimentación brindada por nuestro tutor realizamos las siguientes modificaciones en pro de mejorar los resultados obtenidos y la ejecución de las pruebas.
@@ -40,7 +40,7 @@ Con base en los criterios de evaluación suministrados, se ejecutaron las siguie
 - Adaptación y ejecución de 10 escenarios para correr en la versión 4.44.0 de Ghost, además de la previamente analizada 3.41.1.
 - Ejecución de prueba de regresión visual y generación de reporte HTML con BackstopJS
 
-## [Reporte Semana 5 - ABP Ghost 3.41.1](Reporte Semana 5)
+## [Reporte Semana 5 - ABP Ghost 3.41.1](ReporteSemana5)
 
 ### Funcionalidades Bajo Pruebas
 
