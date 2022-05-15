@@ -14,3 +14,24 @@ Con base en los criterios de evaluación suministrados, se ejecutaron las siguie
 - Habilitar la toma de screenshots durante la ejecución de los 40 escenarios presentados previamente.
 - Adaptación y ejecución de 10 escenarios para correr en la versión 4.44.0 de Ghost, además de la previamente analizada 3.41.1.
 - Ejecución de prueba de regresión visual y generación de reporte HTML con BackstopJS
+- La ejecución se realizó en cuatro computadores con las siguientes configuraciones:
+
+#### Configuración de equipos de pruebas
+|Característica|Especificación|
+|:----|:----:|
+|Marca|Lenovo|
+|Referencia|Lenovo Legion 5 Pro 16ACH6H|
+|Sistema Operativo|Ubuntu 22.04LTS|
+|Procesador|AMD® Ryzen 7 5800h with radeon graphics × 16|
+|RAM|16,0 GB|
+|Tarjeta Gráfica|NVIDIA Corporation GA104M [GeForce RTX 3070 Mobile / Max-Q] / AMD® Renoir|
+|Node.js|14.19.2|
+|npm|6.14.17|
+|Docker version|Docker version 20.10.16, build aa7e414|
+|containerd|1.6.4|
+|JDK|openjdk 11.0.15 2022-04-19|
+||OpenJDK Runtime Environment (build 11.0.15+10-Ubuntu-0ubuntu0.22.04.1)|
+||OpenJDK 64-Bit Server VM (build 11.0.15+10-Ubuntu-0ubuntu0.22.04.1, mixed mode, sharing)|
+|ADB|Android Debug Bridge version 1.0.41|
+||Version 28.0.2-debian|
+||Installed as /usr/lib/android-sdk/platform-tools/adb|
