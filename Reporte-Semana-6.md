@@ -1,4 +1,4 @@
-## [Reporte Semana 6 - APB Ghost 3.41.1 y 4.44.0](ReporteSemana6)
+## Reporte Semana 6 - APB Ghost 3.41.1 y 4.44.0
 
 ### Mejoras respecto de Semana 5
 De acuerdo a la retroalimentación brindada por nuestro tutor realizamos las siguientes modificaciones en pro de mejorar los resultados obtenidos y la ejecución de las pruebas.
