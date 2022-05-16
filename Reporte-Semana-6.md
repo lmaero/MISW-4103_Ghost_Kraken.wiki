@@ -57,4 +57,46 @@ Con base en los criterios de evaluación suministrados, se ejecutaron las siguie
 ||OpenJDK 64-Bit Server VM (Temurin)(build 25.302-b08, mixed mode)|
 |ADB|Android Debug Bridge version 1.0.41|
 ||Installed as   brew install android-platform-tools
-|
+
+
+### Pros y Contras de las tecnologías utilizadas
+
+#### Kraken
+|Pros|Contras|
+|----|-------|
+|Tiene un fácil funcionamiento.|Dificultades para su instalación.|
+|Está basado en herramientas muy utilizadas como Cucumber.|A veces no reconoce instrucciones o se le dificulta.|
+|Permite visualizar fácilmente la interfaz gráfica durante la ejecución de las pruebas.|Tiene una ejecución lenta.|
+||Ejecución límitada, no es posible la elección de algún browser en especifico, si se desea hacer debug del tipo step-by-step|
+||Dificultad en los comandos para poder tomar screenshots|
+||Dificultad para la toma de screenshots de las mismas dimensiones|
+||Dificultad para guardar los screenshots en alguna carpeta deseada|
+||Alta aleatoriedad en los eventos internos de la herramienta|
+
+
+#### Playwright
+|Pros|Contras|
+|----|-------|
+|Tiene un fácil funcionamiento.|Hay que especificar para que tome capturas de pantalla.|
+|Tiene una ejecución rápida e intutitva.|No es muy gráfico.|
+|Reconoce las instrucciones de manera fácil.|No especifica de manera exacta el error cuando falla cuando se escriben mal las instrucciones.|
+|Reconoce la profundidad de los elementos en HTML de manera rápida y fácil.|Algunos selectores solo funcionan en modo step-by-step y no en modo ejecución rápida.|
+|Facilidad en la toma y organización de screenshots para guardarlos en cualquier carpeta deseada||
+
+#### Cypress
+|Pros|Contras|
+|----|-------|
+|Es la herramienta más fácil de usar.|No reconoce muy bien la profundidad de los elementos HTML por lo que toca especificar detalladamente, por lo que complica el tipado.|
+|Tiene una ejecución rápida e intutitva.|No es muy gráfico.|
+|Amplia documentación. |En el modo headed de cypress se desconfigura la dimensión de los pantallazos a diferencia del modo headless|
+|Facilidad de correr los tests los tests por preferencia|Los tiempos de llenado de los campos simula un tiempo de espera aumentando los tiempos de las pruebas.|
+|La estructura de losa archivos de pruebas es amigable|La pantalla Window en el navegador al ejecutar las pruebas en modo --headed no es fácilmente configurable|
+|Facilidad para saber donde está fallando la prueba.||
+
+#### Backstop
+|Pros|Contras|
+|----|-------|
+|Facilidad en su entendimiento y en su implementación.|Cuando hay muchos escenarios se requiere programar un script para poder generar el reporte de manera rápida. |
+|Genera automáticamente un reporte muy detallado, con una interfaz para la comparación bastante útil.||
+
+
