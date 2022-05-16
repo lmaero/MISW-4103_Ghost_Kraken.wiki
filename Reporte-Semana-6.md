@@ -37,3 +37,24 @@ Con base en los criterios de evaluación suministrados, se ejecutaron las siguie
 |ADB|Android Debug Bridge version 1.0.41|
 ||Version 28.0.2-debian|
 ||Installed as /usr/lib/android-sdk/platform-tools/adb|
+
+- Diego
+
+|Característica|Especificación|
+|:----|:----:|
+|Marca|Apple|
+|Referencia|MacBook Pro (14", 2021)|
+|Sistema Operativo|MacOS Monterey 12.1|
+|Procesador|Apple M1 Pro|
+|RAM|16,0 GB|
+|Tarjeta Gráfica|Apple M1 Pro|
+|Node.js|14.19.2|
+|npm|8.9.0|
+|Docker version|Docker version 20.10.14|
+|containerd|1.5.11|
+|JDK|openjdk 1.8.0_302|
+||OpenJDK Runtime Environment (Temurin)(build 1.8.0_302-b08)|
+||OpenJDK 64-Bit Server VM (Temurin)(build 25.302-b08, mixed mode)|
+|ADB|Android Debug Bridge version 1.0.41|
+||Installed as   brew install android-platform-tools
+|
