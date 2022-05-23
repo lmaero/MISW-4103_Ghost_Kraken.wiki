@@ -44,6 +44,9 @@ Con base en los criterios de evaluación suministrados, se ejecutaron las siguie
 
 #### Generate Data
 * Pros
-
+  * Genera arreglo de datos con la cantidad que uno desea
+  * Permite bajar el arreglo de datos en varios formatos (JSON, XML, CSV, etc)
+  * Permite amplia modificación en la variabilidad de datos generados
 * Contras
+  * Pocos tipos de datos ofrecidos para la generación
 
