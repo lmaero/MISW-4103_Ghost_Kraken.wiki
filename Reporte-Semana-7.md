@@ -10,12 +10,12 @@ Con base en los criterios de evaluación suministrados, se ejecutaron las siguie
 #### Escenarios
 
 |Integrante Equipo|Estrategia Generación Datos|Herramienta Utilizada|Funcionalidad Probada|Cantidad|Integración con Pruebas|
-|:----:|:----:|:----:|:-----:|:-----:|:-----:|
-|Alonso Cantu|Datos aleatorios|[Faker](https://fakerjs.dev/)|Registro de Usuario (Login)|5||
-||Data Pool a priori|[Generate Data](https://generatedata.com/generator)|Registro de Usuario (Login)|25||
-|Luis Miguel Guzman|Data Pool a priori|[Mockaroo](https://www.mockaroo.com/)|Creación y Edición de Páginas|10||
-||Data Pool generado dinámicamente|[Faker](https://fakerjs.dev/)|Creación y Edición de Páginas|10||
-||Datos aleatorios|[Faker](https://fakerjs.dev/)|Creación y Edición de Páginas|10||
+|:----:|:----:|:----:|:-----:|:-----:|:-----|
+|Alonso Cantu|Datos aleatorios|[Faker](https://fakerjs.dev/)|Registro de Usuario (Login)|5|Se utilizó la herramienta Faker para poder generar datos aleatorios al momento de ejecutar las pruebas, una de las funcionalidades principales que se utilizaron fue `faker.lorem.sentence();`|
+||Data Pool a priori|[Generate Data](https://generatedata.com/generator)|Registro de Usuario (Login)|25|La herramienta generator sirvio para crea datos y poder almacenarlos en un un archivo .json para utilizar ese datapool a priori en la mayor parte de los escenarios.|
+|Luis Miguel Guzman|Data Pool a priori|[Mockaroo](https://www.mockaroo.com/)|Creación y Edición de Páginas|10|Mockaroo provee una interfaz sencilla para generación de datos de distintos tipos, se aprovechó para crear carácteres extraños, cadenas de caracteres largas, URLs y fechas en formatos no internacionales. Un total de 10 registros organizados en un arreglo de un archivo .json que fue importado directamente en el archivo de pruebas.|
+||Data Pool generado dinámicamente|[Faker](https://fakerjs.dev/)|Creación y Edición de Páginas|10|Se creó una función generadora de datos dinámicos, y adicionalmente se hizo uso de la función random para seleccionar un dato al azar.|
+||Datos aleatorios|[Faker](https://fakerjs.dev/)|Creación y Edición de Páginas|10| Faker se instaló como una librería del proyecto, importable desde cualquier módulo, la generación de datos es demasiado versatil. Los datos generados se generaron durante ejecución de pruebas, es decir, en runtime.|
 |Diego Eslava|Datos aleatorios|[Faker](https://fakerjs.dev/)|Creación y Edición de Tags (Internos y Públicos)|30||
 |Camilo Galvez|Data Pool a priori|[Generate Data](https://generatedata.com/generator)|Opciones Generales panel de administración|10||
 ||Data Pool generado dinámicamente|[Faker](https://fakerjs.dev/)|Opciones Generales panel de administración|10||
@@ -26,13 +26,19 @@ Con base en los criterios de evaluación suministrados, se ejecutaron las siguie
 
 #### Faker
 * Pros
+  * API de generación de datos bastante intuitiva y predecible.
+  * Permite generar distintos tipos de datos, aplicables a distintas pruebas.
 
 * Contras
+  * La forma más sencilla de conocer cómo viene estructurado un tipo de dato hacer un log del dato, para entender qué genera exactamente.
 
 #### Mockaroo
 * Pros
+  * La interfaz web te permite visualizar rápidamente cómo se van a generar los datos.
+  * Permite descargar en distintos formatos de archivo
 
 * Contras
+  * Aparentemente no permite generar más de 5 campos.
 
 #### Generate Data
 * Pros
