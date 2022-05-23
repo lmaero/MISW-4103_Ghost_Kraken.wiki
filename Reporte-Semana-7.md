@@ -28,9 +28,11 @@ Con base en los criterios de evaluación suministrados, se ejecutaron las siguie
 * Pros
   * API de generación de datos bastante intuitiva y predecible.
   * Permite generar distintos tipos de datos, aplicables a distintas pruebas.
+  * Se generan datos aleatorios distintos de manera rápida con un llamado sencillo y fácil de entender.
 
 * Contras
   * La forma más sencilla de conocer cómo viene estructurado un tipo de dato hacer un log del dato, para entender qué genera exactamente.
+  
 
 #### Mockaroo
 * Pros
