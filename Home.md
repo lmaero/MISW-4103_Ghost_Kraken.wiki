@@ -9,7 +9,7 @@
 |Camilo Andres Galvez Vidal|[cgalvezv-uniandes](https://github.com/cgalvezv-uniandes)|<c.galvezv@uniandes.edu.co>|
 |Luis Miguel Guzman Perez|[lmguzmanp](https://github.com/lmguzmanp)|<lm.guzmanp1@uniandes.edu.co>|
 
-## Aplicaión Bajo Pruebas (APB)
+## Aplicación Bajo Pruebas (APB)
 * Ghost v3.41.1
 * Ghost v4.44.0
 
