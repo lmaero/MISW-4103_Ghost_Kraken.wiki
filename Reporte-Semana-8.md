@@ -1,4 +1,4 @@
-## Reporte Semana y - APB Ghost 3.41.1 y Ghost 4.44.0
+## Reporte Semana 8 - APB Ghost 3.41.1 y Ghost 4.44.0
 
 ### Tareas específicas de Semana 8
 
