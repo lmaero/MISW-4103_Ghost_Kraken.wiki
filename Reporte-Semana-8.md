@@ -17,7 +17,7 @@
 
 * Repositorio incluye el código que soporta la ejecución de la estrategia de pruebas. [Link repositorio con código de la estrategia](https://github.com/lmguzmanp/MISW-4103_Ghost_Kraken)
 
-* Video que describe: (i) la estrategias de pruebas; (ii) los resultados de la estrategia para la semana 1; (iii) análisis de los pros/contras de las herramientas usadas; (iv) limitaciones, costos adicionales al presupuesto, ventajas, y desventajas del proceso de pruebas propuesto para las 8 semanas. El video es coherente con la estrategia propuesta. 
+* Video que describe: (i) la estrategias de pruebas; (ii) los resultados de la estrategia para la semana 1; (iii) análisis de los pros/contras de las herramientas usadas; (iv) limitaciones, costos adicionales al presupuesto, ventajas, y desventajas del proceso de pruebas propuesto para las 8 semanas. El video es coherente con la estrategia propuesta. [Video explicativo estrategia de pruebas](https://youtu.be/a7mMPuJK2ps)
 
 * Registro de incidencias, por lo menos 20 issues para la versión bajo pruebas. [Link registro de incidencias de P001 a P020](https://github.com/lmguzmanp/MISW-4103_Ghost_Kraken/issues) - [Link registro de incidencias de P021 a P044](https://misw-4103-cantu-galvez.atlassian.net/jira/software/projects/PA/boards/1)
 -- Es importante aclarar que para ver estas incidencias se debe ingresar con las siguientes credenciales:
