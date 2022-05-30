@@ -37,6 +37,8 @@ en GitHub.
 Los conceptos anteriormente descritos son de vital importancia para asegurar la calidad de la implementación y ejecución
 de una aplicación.
 
+Adicionalmente, se muestra los puntos más importantes dentro de la retrospectiva utilizando la metodología DAKI:
+
 
 |DROP|ADD|
 |:-:|:-:|
