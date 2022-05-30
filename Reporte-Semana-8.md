@@ -22,6 +22,7 @@
 * Registro de incidencias, por lo menos 20 issues para la versión bajo pruebas. [Link registro de incidencias](https://github.com/lmguzmanp/MISW-4103_Ghost_Kraken/issues)
 
 
+### Retrospectiva general del proyecto.
 
 
 
