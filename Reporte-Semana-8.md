@@ -1,5 +1,14 @@
 ## Reporte Semana 8 - APB Ghost 3.41.1 y Ghost 4.44.0
 
+### Para la estrategia de pruebas que se implementará durante las siguientes 8 semanas, se distribuirá de la siguiente manera:
+
+* Para pruebas manuales exploratorias se realizaran 44 pruebas con escenarios positivos y negativos.
+* Para pruebas de reconocimiento se probará de manera aleatoria funcionalidades durante de 3 a 5 minutos.
+* Para pruebas E2E se realizarán 30 escenarios en Cypress y 40 escenarios en Kraken.
+* Para pruebas VRT se hará la comparación de 40 escenarios con sus respectivos screenshots entre la versión 3.41.1 y 4.44.0 del APB Ghost.
+* Para los escenarios de validación de datos se realizarán 120 escenarios, con herramientas de generación de datos como Faker, Generate Data y Mockaroo.
+
+
 ### Tareas específicas de Semana 8
 
 * Estrategia de pruebas siguiendo el formato dado, coherentes con el presupuesto, incluyendo el uso de pruebas manuales, pruebas de reconocimiento, pruebas E2E, VRT y escenarios de validación de datos. [Link del reporte](https://uniandes-my.sharepoint.com/:w:/g/personal/d_eslava_uniandes_edu_co/EbzPhZSVGW5Lrv3oZWGIRU4BJa5HpzDWnQv1hcHbXsN7rw?e=Eicd6w)
