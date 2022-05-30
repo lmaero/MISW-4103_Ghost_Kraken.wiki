@@ -40,13 +40,13 @@ de una aplicación.
 
 |DROP|ADD|
 |:-:|:-:|
-|-Cambiar la estructura de los datos que esperaba la interfaz.|-Aprender mucho más del lenguaje a utilizar previo a su uso.​|
-|-Falta de análisis detallado del código desde el inicio.|-Crear normas comunes respecto de generación de comentarios y estructura del código.​|
-|-No hacer pausas activas durante el desarrollo de funcionalidades.|-Extraer funcionalidades para evitar repetición de código|
+|-No cambiar la estructura de los pool de datos a ingresar en algunos de los escenarios de validación, ya que hay gran cantidad de tipos de datos.|-Definir desde el inicio las herramientas de prueba que se utilizarán.​|
+|-Falta de análisis detallado de la plataforma a probar desde el inicio.|-Conocer la aplicación con una exploración inicial para definir la estrategia de pruebas desde el inicio y poder ejecutarla lo más pronto posible.​|
+|-No hacer pausas activas durante el desarrollo de funcionalidades.|-Extraer los escenarios repetitivos de la implementación de pruebas para evitar repetición de código|
 |||
 |||
-|-Comunicación permanente antes, durante y después de hacer cambios en el repositorio.|-Planteamiento de los casos para pruebas unitarias.|
-|-Coordinación en los procesos de desarrollo para que las funcionalidades tengan coherencia.|-Mejora en la implementación de funcionalidades para realizar una persona las que sean relacionadas o similares.|
+|-Comunicación permanente antes, durante y después de hacer cambios en el repositorio.|-Planteamiento de los casos para los diferentes tipos de pruebas.|
+|-Coordinación en los procesos de desarrollo para que las funcionalidades tengan coherencia.|-Mejora en la implementación de casos de prueba para funcionalidades para realizar una persona las que sean relacionadas o similares.|
 |-La puntualidad fue clave para el correcto desarrollo.||
 |**KEEP**|**IMPROVE**|
 
