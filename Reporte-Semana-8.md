@@ -38,4 +38,16 @@ Los conceptos anteriormente descritos son de vital importancia para asegurar la 
 de una aplicación.
 
 
+|DROP|ADD|
+|:-:|:-:|
+|-Cambiar la estructura de los datos que esperaba la interfaz.|-Aprender mucho más del lenguaje a utilizar previo a su uso.​|
+|-Falta de análisis detallado del código desde el inicio.|-Crear normas comunes respecto de generación de comentarios y estructura del código.​|
+|-No hacer pausas activas durante el desarrollo de funcionalidades.|-Extraer funcionalidades para evitar repetición de código|
+|||
+|||
+|-Comunicación permanente antes, durante y después de hacer cambios en el repositorio.|-Planteamiento de los casos para pruebas unitarias.|
+|-Coordinación en los procesos de desarrollo para que las funcionalidades tengan coherencia.|-Mejora en la implementación de funcionalidades para realizar una persona las que sean relacionadas o similares.|
+|-La puntualidad fue clave para el correcto desarrollo.||
+|**KEEP**|**IMPROVE**|
+
 
