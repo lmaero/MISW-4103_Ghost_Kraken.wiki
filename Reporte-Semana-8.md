@@ -11,7 +11,7 @@
 
 ### Tareas específicas de Semana 8
 
-* Estrategia de pruebas siguiendo el formato dado, coherentes con el presupuesto, incluyendo el uso de pruebas manuales, pruebas de reconocimiento, pruebas E2E, VRT y escenarios de validación de datos. [Link del reporte](https://uniandes-my.sharepoint.com/:w:/g/personal/d_eslava_uniandes_edu_co/EbzPhZSVGW5Lrv3oZWGIRU4BJa5HpzDWnQv1hcHbXsN7rw?e=Eicd6w)
+* Estrategia de pruebas siguiendo el formato dado, coherentes con el presupuesto, incluyendo el uso de pruebas manuales, pruebas de reconocimiento, pruebas E2E, VRT y escenarios de validación de datos. [Link del reporte](https://uniandes-my.sharepoint.com/:b:/g/personal/d_eslava_uniandes_edu_co/EX6NTVizEuVMke568RuJVXQBBaOKAAtGjBXWW9sORh4D3A?e=0iPghz)
 
 * Inventario de pruebas manuales. [Link del inventario de pruebas manuales](https://uniandes-my.sharepoint.com/:x:/g/personal/d_eslava_uniandes_edu_co/EdZBPs3hMGpOlFiKIEv0IxQB_Qy79QOehelCUqQiMi-37g?e=pNeilk)
 
