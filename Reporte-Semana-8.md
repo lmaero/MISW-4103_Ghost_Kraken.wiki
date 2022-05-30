@@ -24,6 +24,15 @@
 
 ### Retrospectiva general del proyecto
 
+A lo largo del curso, se aprendieron diferentes herramientas, metodologías y conceptos para la aplicación de diferentes
+estrategias de pruebas, por ejemplo pruebas manuales, exploratorias, E2E, VRT, escenarios de datos. Los conceptos
+aprendidos son de gran utilidad para asegurar la correcta implementación de herramientas web, en este curso se tuvo
+la oportunidad de probar la aplicación Ghost, de la cual se pudo aprender su arquitectura, funcionalidades principales
+y a su vez se encontraron errores en la version 3.41.1, los cuales fueron reportados en un registro de incidencias
+en GitHub.
+
+Los conceptos anteriormente descritos son de vital importancia para asegurar la calidad de la implementación y ejecución
+de una aplicación.
 
 
 
